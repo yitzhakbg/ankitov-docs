@@ -15,7 +15,6 @@
 # Architecture
 
 - [Architecture Overview](architecture.md)
-- [Strategic Blueprint](architecture/strategic-blueprint.md)
 - [Streaming](architecture/streaming-drm.md)
 
 # Development
@@ -25,6 +24,7 @@
 - [Coding Standards](development/standards.md)
 - [HITL Gate Protocol](development/hitl-gate.md)
 - [Developing with Goose](development/goose.md)
+- [Buzz Hive — Development Workflow](development/hive.md)
 
 # Interleaved Mastery Pipeline
 

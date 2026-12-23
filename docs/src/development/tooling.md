@@ -12,9 +12,8 @@ runtime architecture.
 | **Goose extensions/recipes** | Search, analysis, subagents, and workflows | No |
 | **Jujutsu (`jj`)** | Version control | No |
 | **`scripts/jj-rollback-by-log.sh`** | Plain-language rollback via commit message search | No |
-| **Terax** | Optional terminal/editor workspace | No |
-| **TaskLite, codebase-memory-mcp, LanceDB/Librarian** | Optional planning/context aids | No |
-| **DeepSeek Code Review** | Review gate for normal commits | No |
+| **Buzz Hive** | Agent lanes, task board, ledger, lander (see [`hive.md`](hive.md)) | No |
+| **Code search/indexing (local)** | Repo search and indexing aids | No |
 
 ## AnkiTov components
 
@@ -26,7 +25,7 @@ runtime architecture.
 Rig and backend integration are AnkiTov components; they are not Goose tools.
 Goose may build or run them, but does not use them as its own agent framework.
 
-A factory-harness build or DeepSeek review does not validate the product. Use:
+A factory-harness build does not validate the product. Use:
 
 ```bash
 cd backend
